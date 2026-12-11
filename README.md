@@ -272,7 +272,3 @@ For questions or issues, please:
 - Contact: `<darrell@student.umn.ac.id>`
 
 ---
-
-## 📜 License
-
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
