@@ -1,4 +1,4 @@
-# fine-tuned-MBerT-for-automated-detection-of-bilingual-fake-news-
+# fine-tuned-MBerT-for-automated-detection-of-bilingual-fake-news
 MBerT fine tuning and optimization for bilingual fake news detection using sequential ablation
 # Optimasi Model mBERT Berbasis Fine-Tuning untuk Deteksi Otomatis Berita Hoax Politik DwiBahasa
 
